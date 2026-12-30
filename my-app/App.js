@@ -1,12 +1,18 @@
-import "./global.css"
-import { Text, View } from "react-native";
- 
+import { View } from "react-native";
+import FlatlistComponent from "./components/Flatlist";
+import "./global.css";
+import ScrollViewComponent from "./components/ScrollViewComponent";
+import SafeAreaViewComponent from "./components/SafeAreaViewComponent";
+import ModalComponent from "./components/ModalComponent";
+
 export default function App() {
-  return (
-    <View className="flex-1 items-center justify-center bg-white">
-      <Text className="text-xl font-bold text-blue-500">
-        Welcome to Nativewind!
-      </Text>
+  return ( 
+    <View className="flex-1">
+      <ModalComponent/>
+      {/* <SafeAreaViewComponent/> */}
+      {/* <FlatlistComponent /> */}
+      {/* <ScrollViewComponent/> */}
     </View>
   );
 }
+
