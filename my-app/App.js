@@ -8,8 +8,8 @@ import ModalComponent from "./components/ModalComponent";
 export default function App() {
   return ( 
     <View className="flex-1">
-      <ModalComponent/>
-      {/* <SafeAreaViewComponent/> */}
+      {/* <ModalComponent/> */}
+      <SafeAreaViewComponent/>
       {/* <FlatlistComponent /> */}
       {/* <ScrollViewComponent/> */}
     </View>

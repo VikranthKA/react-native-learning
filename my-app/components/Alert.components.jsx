@@ -13,8 +13,7 @@ function AlertComponents() {
           {text: 'OK', onPress: () => console.log('OK Pressed')},
         ]
     )
-  return (
-  )
+
 }
 
 export default AlertComponents
